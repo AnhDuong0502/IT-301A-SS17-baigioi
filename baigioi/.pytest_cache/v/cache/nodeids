@@ -1,0 +1,10 @@
+[
+  "test_doi_soat_gio.py::test_3000_mon_gan_xep_theo_ma",
+  "test_doi_soat_gio.py::test_dong_ket_qua",
+  "test_doi_soat_gio.py::test_khong_sua_gio_va_ngau_nhien[same_items_v1]",
+  "test_doi_soat_gio.py::test_khong_sua_gio_va_ngau_nhien[same_items_v2]",
+  "test_doi_soat_gio.py::test_khop_khac_thu_tu[same_items_v1]",
+  "test_doi_soat_gio.py::test_khop_khac_thu_tu[same_items_v2]",
+  "test_doi_soat_gio.py::test_so_lan_khac_nhau[same_items_v1]",
+  "test_doi_soat_gio.py::test_so_lan_khac_nhau[same_items_v2]"
+]
